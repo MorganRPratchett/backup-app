@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 6vw;max-width:65rem;color:#173239;background:#fafaf6;font:1.08rem/1.65 system-ui,sans-serif}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.65rem 0;border-bottom:1px solid #ccd8d3}
+nav{display:flex;gap:1.2rem;font-size:.95rem}
+a{color:#006454;text-underline-offset:.24em}
+header a{text-decoration:none}
+a:hover,[aria-current]{text-decoration:underline}
+.brand{font-weight:800;letter-spacing:-.04em;color:#173239;font-size:1.3rem}
+.brand:before{content:"";display:inline-block;border:3px solid #007766;border-radius:50%;height:.63em;width:.63em;margin-right:.55em;box-shadow:inset 0 0 0 3px #fafaf6;background:#007766}
+main{max-width:43rem;padding:clamp(2rem,7vw,5rem) 0}
+.tag,footer{font:600 .8rem/1.6 ui-monospace,monospace;color:#366961}
+.tag{text-transform:uppercase;letter-spacing:.08em}
+h1{font:500 clamp(2.45rem,6vw,4.4rem)/1.04 Georgia,serif;letter-spacing:-.04em;margin:.45em 0}
+.lead{font-size:1.23rem;color:#375251}
+h2{margin:2rem 0 .4rem;font-size:1.3rem}
+p{margin:.45rem 0 1rem}
+aside{border-left:4px solid #007766;background:#e6f2eb;padding:1rem 1.3rem;margin:2rem 0}
+footer{border-top:1px solid #ccd8d3;border-bottom:none}
